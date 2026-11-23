@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-16T13:26:56+00:00",
+  "updated": "2026-11-23T15:47:07+00:00",
   "source": "Google Scholar (citations) + OpenAlex (metadata)",
   "citation_source": "scholar",
   "stats": {
     "publications": 47,
     "repositories": 11,
-    "citations": 311
+    "citations": 313
   },
   "repos": {
     "Arres-1": {
@@ -44,6 +44,14 @@
   },
   "publications": [
     {
+      "title": "Effekter af aborreudsætninger i nye søer",
+      "year": 2026,
+      "venue": "University of Southern Denmark Research Portal (University of Southern Denmark)",
+      "authors": "T Kragh, K Sand-Jensen, JS Sø, E Polauke",
+      "citations": 1,
+      "doi": null
+    },
+    {
       "title": "Phytoplankton Biomass and Growth Limitation During Fifty Years of Reduced Nutrient Loading in Shallow Lake Arresø",
       "year": 2026,
       "venue": "Freshwater Biology 71 (4)",
@@ -58,14 +66,6 @@
       "authors": "E Polauke, JS Sø, K Sand‐Jensen, K Reitzel, T Kragh",
       "citations": 0,
       "doi": "https://doi.org/10.1029/2025jg009340"
-    },
-    {
-      "title": "Effekter af aborreudsætninger i nye søer",
-      "year": 2026,
-      "venue": "University of Southern Denmark Research Portal (University of Southern Denmark)",
-      "authors": "T Kragh, K Sand-Jensen, JS Sø, E Polauke",
-      "citations": 1,
-      "doi": null
     },
     {
       "title": "Ebullition dominates high methane emissions globally across all lake sizes",
@@ -128,7 +128,7 @@
       "year": 2024,
       "venue": "Earth s Future 12 (4)",
       "authors": "GA Weyhenmeyer, AV Chukwuka, O Anneville, JD Brookes, CR Carvalho, JB Cotner, H Grossart et al.",
-      "citations": 69,
+      "citations": 70,
       "doi": "https://doi.org/10.1029/2023ef004387"
     },
     {
@@ -160,7 +160,7 @@
       "year": 2023,
       "venue": "The Science of The Total Environment 878",
       "authors": "JS Sø, K Sand‐Jensen, KT Martinsen, E Polauke, JE Kjær, K Reitzel, T Kragh",
-      "citations": 44,
+      "citations": 45,
       "doi": "https://doi.org/10.1016/j.scitotenv.2023.162895"
     },
     {
@@ -174,7 +174,7 @@
     {
       "title": "Vandløbenes CO2-overmætning og biodiversitet",
       "year": 2022,
-      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue": "Research at the University of Copenhagen (University of Copenhagen) 2",
       "authors": "K Sand‐Jensen, KT Martinsen, JE Kjær, JS Sø, M Baumane, T Kragh, B Lars et al.",
       "citations": 0,
       "doi": null
@@ -214,7 +214,7 @@
     {
       "title": "Klimagasser:fra landjorden, over vandløb og søer til kystvande",
       "year": 2021,
-      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue": "Research at the University of Copenhagen (University of Copenhagen) 4",
       "authors": "K Sand‐Jensen, JE Kjær, KT Martinsen, JS Sø, T Kragh",
       "citations": 0,
       "doi": null
@@ -246,7 +246,7 @@
     {
       "title": "Fysisk design af nye søer kan reducere fosforpuljen og tilgodese biodiversiteten",
       "year": 2020,
-      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue": "Research at the University of Copenhagen (University of Copenhagen) 27 (4)",
       "authors": "JS Sø, T Kragh, K Sand‐Jensen",
       "citations": 0,
       "doi": null
@@ -254,7 +254,7 @@
     {
       "title": "Vandplanternes artsrigdom og udbredelse i nye søer",
       "year": 2020,
-      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue": "Research at the University of Copenhagen (University of Copenhagen) 27 (4)",
       "authors": "L Baastrup‐Spohr, JS Sø, KT Martinsen, NB Zak, E Kristensen, T Kragh, M Søndergaard et al.",
       "citations": 0,
       "doi": null
@@ -262,7 +262,7 @@
     {
       "title": "Vandplanters artsrigdom og udbredelse i nye søer",
       "year": 2020,
-      "venue": "",
+      "venue": "27 (4)",
       "authors": "L Baastrup‐Spohr, JS Sø, KT Martinsen, NB Zak, E Kristensen, T Kragh, M Søndergaard et al.",
       "citations": 0,
       "doi": null
@@ -278,7 +278,7 @@
     {
       "title": "Karaktertræk hos planter i nye danske søer:Kort review",
       "year": 2018,
-      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue": "Research at the University of Copenhagen (University of Copenhagen) 124 (1-2)",
       "authors": "K Sand‐Jensen, RN Mikkeline, JS Sø, B Lars",
       "citations": 0,
       "doi": null
